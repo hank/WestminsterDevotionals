@@ -5,7 +5,7 @@
     "subtitle": "A 10-minute lesson for the whole family",
     "audience": "Boys ages 5 and 8",
     "lessonLengthMinutes": 10,
-    "textUsed": "Westminster Confession of Faith, original 1646 wording",
+    "textUsed": "Westminster Confession of Faith (text as published by the Orthodox Presbyterian Church; chapters 1-17 match the 1646 wording apart from modern spelling)",
     "structure": [
       "opening prayer",
       "opening question",
@@ -35,46 +35,46 @@
         "title": "God the Creator"
       }
     ],
-    "sourceNote": "Scripture quotations are King James Version. Confession quotations follow the standard printed original text. Verify section numbers against your copy before printing."
+    "sourceNote": "Scripture quotations are from the King James Version. Confession quotations are from the Westminster Confession of Faith."
   },
   "lessons": [
     {
       "id": "lesson-03",
       "order": 3,
       "title": "God the Provider",
-      "subtitle": "Chapter 4: Of Providence",
-      "chapter": 4,
+      "subtitle": "Chapter 5: Of Providence",
+      "chapter": 5,
       "chapterTitle": "Of Providence",
       "estimatedMinutes": 10,
-      "citationCheck": "Confirm section numbers 4.2 and 4.4 against your copy. Wording is standard.",
+      "citationCheck": "Quotes are WCF 5.1 and 5.3, checked against the OPC text.",
       "confessionQuote": {
-        "text": "The almighty God hath created all things, and still upholds them, and preserves them in being, and governs them, and all their actions; and is present with every creature, and beholdeth all his works.",
-        "cite": "Westminster Confession of Faith 4.4",
-        "citeShort": "WCF 4.4"
+        "text": "God the great Creator of all things doth uphold, direct, dispose, and govern all creatures, actions, and things, from the greatest even to the least, by his most wise and holy providence, according to his infallible foreknowledge, and the free and immutable counsel of his own will, to the praise of the glory of his wisdom, power, justice, goodness, and mercy.",
+        "cite": "Westminster Confession of Faith 5.1",
+        "citeShort": "WCF 5.1"
       },
       "secondaryQuote": {
-        "text": "Although God be the sole author of all things, and worketh all things by his own power, yet it is pleased him to work many things by the ministry of angels, by the ministry of men, and by the instrumentality of the meanest creatures.",
-        "cite": "Westminster Confession of Faith 4.2",
-        "citeShort": "WCF 4.2"
+        "text": "God, in his ordinary providence, maketh use of means, yet is free to work without, above, and against them, at his pleasure.",
+        "cite": "Westminster Confession of Faith 5.3",
+        "citeShort": "WCF 5.3"
       },
       "openingQuestion": "Who keeps the sun rising, the snow falling, and you safe at night?",
       "openingAnswer": "God. He holds everything in place.",
       "unpack": [
         {
-          "term": "upholds",
-          "meaning": "He holds it up. Nothing stays in existence unless He lets it."
+          "term": "uphold",
+          "meaning": "He holds it up. Nothing stays in existence unless He keeps it there."
         },
         {
-          "term": "governs",
+          "term": "govern",
           "meaning": "He is in charge of what happens to it."
         },
         {
-          "term": "present with every creature",
-          "meaning": "He is not far off. He is right there with every single thing He made."
+          "term": "from the greatest even to the least",
+          "meaning": "Nothing is too big for Him and nothing is too small. Stars and sparrows, kings and boys."
         },
         {
-          "term": "by the meanest creatures",
-          "meaning": "God often works through ordinary things and ordinary people. Even a sparrow or a child can be His instrument."
+          "term": "maketh use of means",
+          "meaning": "God usually works through ordinary things: food, medicine, parents, rain. But He is free to work without them, above them, or against them whenever He pleases."
         }
       ],
       "scripture": [
@@ -84,7 +84,7 @@
         },
         {
           "ref": "Proverbs 16:9",
-          "text": "The heart of man deviseth his ways: and the LORD directeth his steps."
+          "text": "A man's heart deviseth his way: but the LORD directeth his steps."
         },
         {
           "ref": "Genesis 8:22",
@@ -115,21 +115,21 @@
         "point": "God's unseen care is real care."
       },
       "memoryLine": {
-        "full": "God upholds all things, governs all things, and is present with every creature.",
+        "full": "God upholds and governs all things, from the greatest even to the least.",
         "short": "God holds everything. God is with everything."
       },
       "questions": [
         {
           "ask": "Who upholds all things?",
-          "answer": "The almighty God."
+          "answer": "God the great Creator of all things."
         },
         {
-          "ask": "Is God only watching from heaven?",
-          "answer": "No. He is present with every creature."
+          "ask": "Is anything too small for God to care for?",
+          "answer": "No. He governs all things, from the greatest even to the least."
         },
         {
-          "ask": "Can God use ordinary people and animals to do His will?",
-          "answer": "Yes. He works many things by the meanest creatures."
+          "ask": "Does God use ordinary means like food and doctors?",
+          "answer": "Yes, in His ordinary providence. But He is free to work without, above, and against them, at His pleasure."
         }
       ],
       "application": {
@@ -141,49 +141,53 @@
         "body": "You hold all things in Your hands. You hold the sun and the snow and the food on our table and the breath in our lungs. We do not understand all Your ways, but we trust that You are good and that You care for us. Take away our worry. Teach us to trust You in small things as well as great ones. Help us to see Your hand at work in our home, in the yard, and in the lives of the people You love.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "Providence is God's ongoing care. He created all things, upholds them in being, governs all their actions, and is present with every creature, working through means as He pleases."
+      "olderBoyReview": "Providence is God's ongoing care. God the great Creator upholds, directs, disposes, and governs all creatures, actions, and things, from the greatest to the least. Ordinarily He works through means, yet He is free to work without, above, and against them."
     },
     {
       "id": "lesson-04",
       "order": 4,
       "title": "The Covenant of Grace",
-      "subtitle": "Chapter 5: Of the Covenant of Grace",
-      "chapter": 5,
-      "chapterTitle": "Of the Covenant of Grace",
+      "subtitle": "Chapter 7: Of God's Covenant with Man",
+      "chapter": 7,
+      "chapterTitle": "Of God's Covenant with Man",
       "estimatedMinutes": 10,
-      "citationCheck": "Verify the section number for the covenant quote against your copy before printing.",
+      "citationCheck": "Quotes are WCF 7.3 and 7.1, checked against the OPC text. The 1646 Confession has no separate chapter 'Of the Covenant of Grace'; it is taught in chapter 7.",
       "confessionQuote": {
-        "text": "The covenant of grace is God's eternal, free, and unconditional stipulation of life and salvation to all the elect, in Christ.",
-        "cite": "Westminster Confession of Faith, Chapter 5, Of the Covenant of Grace",
-        "citeShort": "WCF 5.1"
+        "text": "Man, by his fall, having made himself incapable of life by that covenant, the Lord was pleased to make a second, commonly called the covenant of grace; wherein he freely offereth unto sinners life and salvation by Jesus Christ; requiring of them faith in him, that they may be saved, and promising to give unto all those that are ordained unto eternal life his Holy Spirit, to make them willing, and able to believe.",
+        "cite": "Westminster Confession of Faith 7.3",
+        "citeShort": "WCF 7.3"
       },
       "secondaryQuote": {
-        "text": "The Lord, in the ordinary course of his providence, maketh use of means, yet is free to work without, above, and against them, at his pleasure.",
-        "cite": "Westminster Confession of Faith 5.3",
-        "citeShort": "WCF 5.3"
+        "text": "The distance between God and the creature is so great, that although reasonable creatures do owe obedience unto him as their Creator, yet they could never have any fruition of him as their blessedness and reward, but by some voluntary condescension on God's part, which he hath been pleased to express by way of covenant.",
+        "cite": "Westminster Confession of Faith 7.1",
+        "citeShort": "WCF 7.1"
       },
       "openingQuestion": "What is a covenant?",
       "openingAnswer": "A solemn promise between two parties, with promises and obligations on both sides.",
       "unpack": [
         {
-          "term": "eternal",
-          "meaning": "God made this promise before time began. It does not depend on a particular year or a particular mood."
+          "term": "covenant of works",
+          "meaning": "The first covenant, made with Adam: life if he obeyed perfectly. Adam broke it when he fell."
         },
         {
-          "term": "free and unconditional",
-          "meaning": "God saves us because He graciously chose to, not because we earned it."
+          "term": "covenant of grace",
+          "meaning": "The second covenant. God promises life and salvation as a gift, through Jesus Christ."
         },
         {
-          "term": "stipulation",
-          "meaning": "A promise, a binding agreement."
+          "term": "freely offereth",
+          "meaning": "Salvation is offered as a gift. We cannot earn it or pay for it."
         },
         {
-          "term": "in Christ",
-          "meaning": "The promise is centered on Jesus. He is the covenant head. What He has, we have."
+          "term": "requiring of them faith in him",
+          "meaning": "What God asks is that we trust Jesus. And even that faith He gives us."
         },
         {
-          "term": "maketh use of means",
-          "meaning": "Normally God works through the means He appointed: His Word, prayer, the sacraments, and the church."
+          "term": "his Holy Spirit, to make them willing, and able to believe",
+          "meaning": "God does not leave us to believe on our own. He sends His Spirit so that we want to believe and can."
+        },
+        {
+          "term": "voluntary condescension",
+          "meaning": "God stooping down to us because He chose to. He did not have to make any promise to us at all."
         }
       ],
       "scripture": [
@@ -193,11 +197,11 @@
         },
         {
           "ref": "Genesis 22:17-18",
-          "text": "And now I know that thou fearest God; for thou hast not withheld thy son from me. And in blessing I will bless thee, and in multiplying I will multiply thy seed, that in thy seed shall all the nations of the earth be blessed."
+          "text": "That in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore; and thy seed shall possess the gate of his enemies; And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice."
         },
         {
           "ref": "Romans 4:5",
-          "text": "To him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted to him for righteousness."
+          "text": "But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness."
         }
       ],
       "scriptureQuestions": [
@@ -224,21 +228,21 @@
         "point": "God's promises are safe because He cannot forget and He cannot die."
       },
       "memoryLine": {
-        "full": "The covenant of grace is God's eternal, free, and unconditional promise of life and salvation to all the elect, in Christ.",
+        "full": "In the covenant of grace God freely offers life and salvation by Jesus Christ.",
         "short": "God promised salvation in Christ. Freely. Forever."
       },
       "questions": [
         {
-          "ask": "Is God's covenant promise earned by us?",
-          "answer": "No. It is free and unconditional."
+          "ask": "Do we earn God's covenant promise?",
+          "answer": "No. God freely offers life and salvation by Jesus Christ."
         },
         {
-          "ask": "Who is the covenant centered on?",
-          "answer": "Christ."
+          "ask": "Who is the covenant of grace centered on?",
+          "answer": "Jesus Christ."
         },
         {
-          "ask": "Does God usually work through means?",
-          "answer": "Yes, but He is free to work without, above, and against them at His pleasure."
+          "ask": "What does God require of us in this covenant?",
+          "answer": "Faith in Jesus. And He promises His Holy Spirit to make us willing and able to believe."
         }
       ],
       "application": {
@@ -250,58 +254,62 @@
         "body": "You made Your covenant before the world began, and You will not break it. You promised life and salvation in Jesus Christ, and You have kept every word. We believe Your promises and we lean on them, especially the promise that Jesus rose again and that those who trust Him will be with You forever. Write Your promises on our hearts. Give us faith to believe Your Word even when we cannot see the answer.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "The covenant of grace is God's eternal, free, and unconditional stipulation of life and salvation to the elect in Christ, revealed progressively and ordinarily accomplished through appointed means."
+      "olderBoyReview": "Adam broke the covenant of works. God then made a second covenant, the covenant of grace, in which He freely offers sinners life and salvation by Jesus Christ, requires faith in Him, and promises His Holy Spirit to make the elect willing and able to believe."
     },
     {
       "id": "lesson-05",
       "order": 5,
       "title": "God Became Human",
-      "subtitle": "Chapter 6: Of the Incarnation of the Son of God",
-      "chapter": 6,
-      "chapterTitle": "Of the Incarnation of the Son of God",
+      "subtitle": "Chapter 8: Of Christ the Mediator",
+      "chapter": 8,
+      "chapterTitle": "Of Christ the Mediator",
       "estimatedMinutes": 10,
-      "citationCheck": "Sections 6.2, 6.3, and 6.4. Wording is standard and widely quoted. Verify numbering only.",
+      "citationCheck": "Quotes are both from WCF 8.2, checked against the OPC text. The 1646 Confession has no chapter 'Of the Incarnation'; it is taught in 8.2.",
       "confessionQuote": {
-        "text": "The Son of God, by his incarnation, did not cease to be the Son of God, nor did he in any sense cease to be God.",
-        "cite": "Westminster Confession of Faith 6.2",
-        "citeShort": "WCF 6.2"
+        "text": "The Son of God, the second person in the Trinity, being very and eternal God, of one substance and equal with the Father, did, when the fullness of time was come, take upon him man's nature, with all the essential properties, and common infirmities thereof, yet without sin; being conceived by the power of the Holy Ghost, in the womb of the virgin Mary, of her substance.",
+        "cite": "Westminster Confession of Faith 8.2",
+        "citeShort": "WCF 8.2"
       },
       "secondaryQuote": {
-        "text": "The Son of God, in his incarnation, did assume to himself a most pure and sinless human nature, with all its essential properties and common infirmities thereof, truly human, yet without sin, being conceived by the power of the Holy Ghost of the Virgin Mary, of her substance, and born of her.",
-        "cite": "Westminster Confession of Faith 6.4",
-        "citeShort": "WCF 6.4"
+        "text": "So that two whole, perfect, and distinct natures, the Godhead and the manhood, were inseparably joined together in one person, without conversion, composition, or confusion. Which person is very God, and very man, yet one Christ, the only Mediator between God and man.",
+        "cite": "Westminster Confession of Faith 8.2",
+        "citeShort": "WCF 8.2"
       },
       "openingQuestion": "Why did God become a person?",
       "openingAnswer": "So that He could stand in our place and save us.",
       "unpack": [
         {
-          "term": "incarnation",
-          "meaning": "The Son of God took on a human body and a human soul. He became truly human without ceasing to be truly God."
+          "term": "very and eternal God",
+          "meaning": "The Son is truly God, and always has been. He did not begin at Bethlehem."
+        },
+        {
+          "term": "take upon him man's nature",
+          "meaning": "The Son of God took a real human body and a real human soul. This is called the incarnation."
         },
         {
           "term": "common infirmities",
-          "meaning": "Real human weaknesses: hunger, tiredness, tears, weariness. He had them. He just did not have sin."
+          "meaning": "Real human weaknesses: hunger, tiredness, tears. He had them. He just did not have sin."
         },
         {
           "term": "of her substance",
-          "meaning": "Jesus was born of Mary's substance. He was a real human being from a real human mother, not an apparition."
+          "meaning": "Jesus was born from Mary's own body. He was a real human being from a real human mother."
         },
         {
-          "term": "without sin",
+          "term": "yet without sin",
           "meaning": "He was tempted like we are, yet never sinned."
         },
         {
-          "term": "one Person, two natures",
-          "meaning": "One person, the Son, who is fully God and fully man."
+          "term": "two whole, perfect, and distinct natures… in one person",
+          "meaning": "One person, the Son, who is fully God and fully man. The two natures are joined but not mixed."
         }
       ],
       "scripture": [
         {
           "ref": "John 1:14",
-          "text": "And the Word was made flesh, and dwelt among us, and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth."
+          "text": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."
         },
         {
-          "ref": "Philippians 2:5-7",
+          "ref": "Philippians 2:5-8",
           "text": "Let this mind be in you, which was also in Christ Jesus: Who, being in the form of God, thought it not robbery to be equal with God: But made himself of no reputation, and took upon him the form of a servant, and was made in the likeness of men: And being found in fashion as a man, he humbled himself, and became obedient unto death, even the death of the cross."
         },
         {
@@ -339,15 +347,15 @@
       "questions": [
         {
           "ask": "Did Jesus stop being God when He became a man?",
-          "answer": "No. He did not cease to be the Son of God, nor did he in any sense cease to be God."
+          "answer": "No. He is very God and very man, yet one Christ."
         },
         {
           "ask": "Was Jesus born of a real mother?",
-          "answer": "Yes, of the substance of the Virgin Mary, by the power of the Holy Ghost."
+          "answer": "Yes. He was conceived by the power of the Holy Ghost, in the womb of the virgin Mary, of her substance."
         },
         {
           "ask": "What weaknesses did Jesus have?",
-          "answer": "All human infirmities, but no sin."
+          "answer": "The common infirmities of man, yet without sin."
         }
       ],
       "application": {
@@ -359,78 +367,77 @@
         "body": "You did not stay far away in heaven. You took a body, a tired body, and you lived among us. You know what it is to be hungry and tired and grieved. We praise You for Your humility, that You humbled Yourself and became obedient unto death, even the death of the cross. Thank You that You are holy and sinless, and we are not. Thank You that You came to bring us back to God.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "In the incarnation the Son of God assumed to Himself a most pure and sinless human nature, with all its essential properties and common infirmities thereof, truly human and yet without sin, being conceived by the Holy Ghost of the Virgin Mary. He did not cease to be God."
+      "olderBoyReview": "The Son of God, very and eternal God, took upon Him man's nature, with all its essential properties and common infirmities, yet without sin, being conceived by the Holy Ghost in the virgin Mary. The Godhead and the manhood are joined in one person without conversion, composition, or confusion: very God and very man, yet one Christ."
     },
     {
       "id": "lesson-06",
       "order": 6,
       "title": "Jesus Is Our Mediator",
-      "subtitle": "Chapter 7: Of Christ the Mediator",
-      "chapter": 7,
+      "subtitle": "Chapter 8: Of Christ the Mediator",
+      "chapter": 8,
       "chapterTitle": "Of Christ the Mediator",
       "estimatedMinutes": 10,
-      "citationCheck": "Verify section numbering for the mediation quote against your copy. The wording of the quoted portion is standard.",
+      "citationCheck": "Quotes are WCF 8.1 and 8.5, checked against the OPC text.",
       "confessionQuote": {
-        "text": "The Lord our God, in his infinite wisdom and goodness, did, of his own free will, determine to become the mediator of the covenant of grace, and to that end hath ordained himself to be the mediator.",
-        "cite": "Westminster Confession of Faith, Chapter 7, Of Christ the Mediator",
-        "citeShort": "WCF 7.1"
+        "text": "It pleased God, in his eternal purpose, to choose and ordain the Lord Jesus, his only begotten Son, to be the Mediator between God and man, the Prophet, Priest, and King, the Head and Savior of his church, the Heir of all things, and Judge of the world: unto whom he did from all eternity give a people, to be his seed, and to be by him in time redeemed, called, justified, sanctified, and glorified.",
+        "cite": "Westminster Confession of Faith 8.1",
+        "citeShort": "WCF 8.1"
       },
       "secondaryQuote": {
-        "text": "Christ, the Lord, in his incarnation and exaltation, did, in the fullness of time, become the mediator of the covenant of grace, the covenant of works, and the covenant of grace.",
-        "cite": "Westminster Confession of Faith 7.3",
-        "citeShort": "WCF 7.3",
-        "warning": "This passage contains repeated wording in some printed editions. Read it in your copy before using it aloud and use the first sentence only if the printed text is redundant."
+        "text": "The Lord Jesus, by his perfect obedience, and sacrifice of himself, which he, through the eternal Spirit, once offered up unto God, hath fully satisfied the justice of his Father; and purchased, not only reconciliation, but an everlasting inheritance in the kingdom of heaven, for all those whom the Father hath given unto him.",
+        "cite": "Westminster Confession of Faith 8.5",
+        "citeShort": "WCF 8.5"
       },
       "openingQuestion": "What does a mediator do?",
       "openingAnswer": "He stands between two parties who are at odds and brings them together.",
       "unpack": [
         {
-          "term": "mediator",
-          "meaning": "A go-between who reconciles. A mediator has standing with both sides."
+          "term": "Mediator",
+          "meaning": "A go-between who brings two sides back together. Jesus can do it because He is both God and man."
         },
         {
-          "term": "in his own free will",
-          "meaning": "God chose to do this. It was not forced on Him."
+          "term": "choose and ordain",
+          "meaning": "God the Father picked Jesus for this work and appointed Him to it, in His eternal purpose, before the world began."
         },
         {
-          "term": "infinite wisdom and goodness",
-          "meaning": "There was a right way and a good way to save sinners, and God found it."
+          "term": "Prophet, Priest, and King",
+          "meaning": "As Prophet He tells us God's Word. As Priest He offered Himself for us and prays for us. As King He rules and protects us."
         },
         {
-          "term": "ordinance",
-          "meaning": "Something God arranged and appointed in advance."
+          "term": "fully satisfied the justice of his Father",
+          "meaning": "The punishment for sin was paid completely. Nothing is left owing."
         },
         {
-          "term": "covenant of works",
-          "meaning": "The promise made to Adam in Eden, requiring perfect obedience. No one could keep it but Christ could."
+          "term": "reconciliation",
+          "meaning": "Enemies made friends. Through Jesus, sinners are brought back to God."
         }
       ],
       "scripture": [
         {
           "ref": "1 Timothy 2:5",
-          "text": "For there is one God, and one Mediator between God and men, a man, Christ Jesus."
+          "text": "For there is one God, and one mediator between God and men, the man Christ Jesus."
         },
         {
-          "ref": "Romans 8:28",
-          "text": "And we know that all things work together for good to them that love God, to them who are called according to his purpose."
+          "ref": "2 Corinthians 5:18",
+          "text": "And all things are of God, who hath reconciled us to himself by Jesus Christ, and hath given to us the ministry of reconciliation."
         },
         {
           "ref": "John 10:18",
-          "text": "No man taketh my life from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again."
+          "text": "No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. This commandment have I received of my Father."
         }
       ],
       "scriptureQuestions": [
         {
           "ask": "How many mediators are there?",
-          "answer": "One, Christ Jesus."
+          "answer": "One, the man Christ Jesus."
         },
         {
           "ask": "Between whom is He?",
           "answer": "Between God and men."
         },
         {
-          "ask": "Who laid down His life?",
-          "answer": "Jesus Himself, of His own will, and He has power to take it again."
+          "ask": "Did anyone take Jesus' life from Him?",
+          "answer": "No. He laid it down of Himself, and He had power to take it again."
         }
       ],
       "objectLesson": {
@@ -450,15 +457,15 @@
       "questions": [
         {
           "ask": "Who is the one Mediator?",
-          "answer": "Jesus Christ, a man."
+          "answer": "The Lord Jesus Christ."
         },
         {
-          "ask": "Did God choose to become a mediator?",
-          "answer": "Yes, of His own free will."
+          "ask": "Who chose Jesus to be the Mediator?",
+          "answer": "God the Father, in His eternal purpose."
         },
         {
-          "ask": "How far did Jesus go to make peace?",
-          "answer": "To the death of the cross."
+          "ask": "What did Jesus purchase by His sacrifice?",
+          "answer": "Reconciliation with God, and an everlasting inheritance in the kingdom of heaven."
         }
       ],
       "application": {
@@ -470,65 +477,69 @@
         "body": "You stand between us and the Father. You took our place under the law that we broke, and you bore the punishment we deserved. We have nothing to offer You but ourselves, and You have already given everything. We ask You to plead for us, to make us right with God, and to bring us all the way home. Teach us to run to You quickly and to trust that the peace is made.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "Christ, in His incarnation and exaltation, became the mediator of the covenant of grace, satisfying both divine justice and the demands of the covenant of works on behalf of the elect."
+      "olderBoyReview": "God, in His eternal purpose, chose and ordained the Lord Jesus to be Mediator between God and man: Prophet, Priest, and King. By His perfect obedience and sacrifice of Himself He fully satisfied the justice of His Father, and purchased reconciliation and an everlasting inheritance for all whom the Father has given Him."
     },
     {
       "id": "lesson-07",
       "order": 7,
       "title": "The Spirit Who Gives New Hearts",
-      "subtitle": "Chapter 8: Of the Holy Spirit",
-      "chapter": 8,
-      "chapterTitle": "Of the Holy Spirit",
+      "subtitle": "Chapter 10: Of Effectual Calling",
+      "chapter": 10,
+      "chapterTitle": "Of Effectual Calling",
       "estimatedMinutes": 10,
-      "citationCheck": "Section 8.1 is standard and widely quoted. Verify numbering only.",
+      "citationCheck": "Quotes are WCF 10.2 and 10.1, checked against the OPC text. The 1646 Confession has no chapter 'Of the Holy Spirit'; the Spirit's work of giving new hearts is taught in chapter 10.",
       "confessionQuote": {
-        "text": "The Holy Spirit, the third person in the Trinity, is the author and finisher of all salvation in the elect.",
-        "cite": "Westminster Confession of Faith 8.1",
-        "citeShort": "WCF 8.1"
+        "text": "This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, who is altogether passive therein, until, being quickened and renewed by the Holy Spirit, he is thereby enabled to answer this call, and to embrace the grace offered and conveyed in it.",
+        "cite": "Westminster Confession of Faith 10.2",
+        "citeShort": "WCF 10.2"
       },
       "secondaryQuote": {
-        "text": "By his powerful and effectual working, he quickens the dead, and worketh in them the new birth.",
-        "cite": "Westminster Confession of Faith 8.3",
-        "citeShort": "WCF 8.3"
+        "text": "All those whom God hath predestinated unto life, and those only, he is pleased, in his appointed and accepted time, effectually to call, by his Word and Spirit, out of that state of sin and death, in which they are by nature, to grace and salvation, by Jesus Christ; enlightening their minds spiritually and savingly to understand the things of God, taking away their heart of stone, and giving unto them a heart of flesh; renewing their wills, and, by his almighty power, determining them to that which is good, and effectually drawing them to Jesus Christ: yet so, as they come most freely, being made willing by his grace.",
+        "cite": "Westminster Confession of Faith 10.1",
+        "citeShort": "WCF 10.1"
       },
       "openingQuestion": "Can a dead man make himself alive?",
       "openingAnswer": "No. Someone else has to give him life.",
       "unpack": [
         {
-          "term": "third person in the Trinity",
-          "meaning": "The Holy Spirit is fully God, the third Person, not a power or a force."
+          "term": "effectual call",
+          "meaning": "A call that works. Like Jesus calling Lazarus out of the tomb: the call itself gives the life to answer it."
         },
         {
-          "term": "author and finisher",
-          "meaning": "He starts the work of salvation and He carries it through to the end. He does not begin something He will not finish."
+          "term": "altogether passive",
+          "meaning": "Like a dead man, we do nothing to make ourselves alive. God does the work."
         },
         {
-          "term": "quickens the dead",
-          "meaning": "He makes spiritually dead people alive. It is His power, not our decision."
+          "term": "quickened and renewed by the Holy Spirit",
+          "meaning": "Made alive and made new. It is the Spirit's power, not our own decision."
         },
         {
-          "term": "new birth",
-          "meaning": "God changes what we are from the inside. We do not grow into a child of God. We are born one."
+          "term": "taking away their heart of stone, and giving unto them a heart of flesh",
+          "meaning": "God changes what we are on the inside. This is the new birth."
+        },
+        {
+          "term": "made willing by his grace",
+          "meaning": "We come to Jesus freely, because God has changed what we want."
         }
       ],
       "scripture": [
         {
           "ref": "John 16:8-11",
-          "text": "And he will reprove the world of sin, and of righteousness, and of judgment: Because the prince of this world hath been judged. And he will reprove the world concerning righteousness, because I go to my Father, and ye see me no more."
+          "text": "And when he is come, he will reprove the world of sin, and of righteousness, and of judgment: Of sin, because they believe not on me; Of righteousness, because I go to my Father, and ye see me no more; Of judgment, because the prince of this world is judged."
         },
         {
           "ref": "Ezekiel 36:26",
-          "text": "And I will give you a new heart, and put a new spirit within you, and I will take away the stony heart out of your flesh, and give you a heart of flesh."
+          "text": "A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh."
         },
         {
           "ref": "John 3:5-6",
-          "text": "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of flesh is flesh; and that which is born of the Spirit is spirit."
+          "text": "Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh; and that which is born of the Spirit is spirit."
         }
       ],
       "scriptureQuestions": [
         {
-          "ask": "What does the Spirit reveal?",
-          "answer": "Sin, righteousness, and judgment."
+          "ask": "Of what three things does the Spirit reprove the world?",
+          "answer": "Of sin, of righteousness, and of judgment."
         },
         {
           "ask": "What does God give a person in this passage?",
@@ -544,27 +555,27 @@
         "instructions": [
           "Hold up a dried seed or a dead twig. Say: 'This looks like nothing. It cannot wake itself up.'",
           "Say: 'Our hearts are like this seed. Dead in sin. We cannot give ourselves life any more than a seed can push itself out of the ground.'",
-          "Say: 'But the Spirit works like the rain and the warmth. He quickens the dead and works in them the new birth. The life comes from Him.'",
+          "Say: 'But the Spirit works like the rain and the warmth. He quickens and renews us. The life comes from Him.'",
           "Then say the memory line together."
         ],
         "point": "No one saves themselves. The Spirit does the work."
       },
       "memoryLine": {
-        "full": "The Holy Spirit is the author and finisher of all salvation in the elect.",
-        "short": "The Spirit starts it. The Spirit finishes it."
+        "full": "We are quickened and renewed by the Holy Spirit, and so enabled to answer God's call.",
+        "short": "The Spirit gives new hearts."
       },
       "questions": [
         {
-          "ask": "Who is the author of salvation?",
-          "answer": "The Holy Spirit, the third Person in the Trinity."
+          "ask": "Who makes a dead heart alive?",
+          "answer": "The Holy Spirit. We are quickened and renewed by Him."
         },
         {
-          "ask": "Who is the finisher of salvation?",
-          "answer": "The same, the Holy Spirit."
+          "ask": "What does God take away, and what does He give?",
+          "answer": "He takes away the heart of stone and gives a heart of flesh."
         },
         {
           "ask": "Can a dead person give himself life?",
-          "answer": "No. The Spirit quickens the dead and works in them the new birth."
+          "answer": "No. We are altogether passive until the Holy Spirit quickens and renews us."
         }
       ],
       "application": {
@@ -576,49 +587,49 @@
         "body": "You are God, and You are the one who makes dead hearts alive. We cannot save ourselves and we cannot raise ourselves. Work in us. Give us new hearts. Take away the hardness and give us hearts of flesh. Help us to listen to Your Word, and teach us to pray. Do this work in our home and in the hearts of every member of our family. We are Yours, not our own.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "The Holy Spirit, the third Person in the Trinity, is the author and finisher of all salvation in the elect, illuminating them, effectually calling and regenerating them, and continuing that work in them."
+      "olderBoyReview": "God effectually calls His people by His Word and Spirit out of sin and death to grace and salvation in Christ. Man is altogether passive in this until he is quickened and renewed by the Holy Spirit, who takes away the heart of stone, gives a heart of flesh, and renews the will, so that he comes most freely, being made willing by grace."
     },
     {
       "id": "lesson-08",
       "order": 8,
       "title": "Righteous by Grace",
-      "subtitle": "Chapter 9: Of Free Justification",
-      "chapter": 9,
-      "chapterTitle": "Of Free Justification",
+      "subtitle": "Chapter 11: Of Justification",
+      "chapter": 11,
+      "chapterTitle": "Of Justification",
       "estimatedMinutes": 10,
-      "citationCheck": "Sections 9.1 and 9.3 are standard and widely quoted. Verify numbering only.",
+      "citationCheck": "Quotes are WCF 11.1 (shortened, omission marked) and 11.3 (first sentence), checked against the OPC text.",
       "confessionQuote": {
-        "text": "Those whom God effectually calleth, he also freely justifieth: not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; the righteousness of God in Christ imputed, and received by faith alone.",
-        "cite": "Westminster Confession of Faith 9.1",
-        "citeShort": "WCF 9.1"
+        "text": "Those whom God effectually calleth, he also freely justifieth: not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; not for anything wrought in them, or done by them, but for Christ's sake alone; … but by imputing the obedience and satisfaction of Christ unto them, they receiving and resting on him and his righteousness, by faith; which faith they have not of themselves, it is the gift of God.",
+        "cite": "Westminster Confession of Faith 11.1",
+        "citeShort": "WCF 11.1"
       },
       "secondaryQuote": {
-        "text": "Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did fully satisfy all the demands of God's law and justice on their behalf.",
-        "cite": "Westminster Confession of Faith 9.3",
-        "citeShort": "WCF 9.3"
+        "text": "Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father's justice in their behalf.",
+        "cite": "Westminster Confession of Faith 11.3",
+        "citeShort": "WCF 11.3"
       },
       "openingQuestion": "What does it mean to be righteous?",
       "openingAnswer": "To be right with God, not guilty and not owed anything.",
       "unpack": [
         {
           "term": "freely justifieth",
-          "meaning": "Salvation is a gift. God does not charge for it."
+          "meaning": "Being declared right with God is a gift. God does not charge for it."
         },
         {
           "term": "not by infusing righteousness",
-          "meaning": "God does not pour a substance into us. He declares us righteous."
+          "meaning": "God does not pour goodness into us and then accept us. He declares us righteous for Jesus' sake."
         },
         {
           "term": "pardoning their sins",
           "meaning": "The debt of sin is cancelled. It is wiped out, not merely reduced."
         },
         {
-          "term": "imputed",
-          "meaning": "Christ's righteousness is counted as ours, and our debt is counted as His. It is a transfer, not an improvement."
+          "term": "imputing the obedience and satisfaction of Christ",
+          "meaning": "Jesus' perfect obedience and His payment for sin are counted as ours. It is a transfer, not an improvement."
         },
         {
-          "term": "by faith alone",
-          "meaning": "Faith is the instrument, not the merit. Faith itself is a gift."
+          "term": "receiving and resting on him… by faith",
+          "meaning": "Faith is the empty hand that receives Jesus. It earns nothing. And faith itself is the gift of God."
         },
         {
           "term": "fully discharge the debt",
@@ -628,7 +639,7 @@
       "scripture": [
         {
           "ref": "Romans 8:1",
-          "text": "There is therefore now no condemnation to them that are in Christ Jesus, who walk not after the flesh, but after the Spirit."
+          "text": "There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit."
         },
         {
           "ref": "2 Corinthians 5:21",
@@ -636,7 +647,7 @@
         },
         {
           "ref": "Romans 3:24",
-          "text": "And being justified freely by his grace through the redemption that is in Christ Jesus:"
+          "text": "Being justified freely by his grace through the redemption that is in Christ Jesus."
         }
       ],
       "scriptureQuestions": [
@@ -691,73 +702,75 @@
         "body": "We confess that we cannot save ourselves. We have sinned, and we cannot pay. Thank You that Jesus stood in our place, obeyed where we disobeyed, and died in our place. We receive Your gift by faith. Forgive us for trying to earn what is given. Teach us to live grateful and obedient, not to purchase heaven, but out of love for the One who purchased us.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "Those whom God effectually calls He freely justifies, not by infusing righteousness, but by pardoning their sins and accounting and accepting their persons as righteous, the righteousness of God in Christ imputed and received by faith alone."
+      "olderBoyReview": "Those whom God effectually calls He freely justifies: not by infusing righteousness, but by pardoning their sins and accounting and accepting them as righteous, for Christ's sake alone, by imputing Christ's obedience and satisfaction to them. They receive and rest on Him by faith, and that faith is the gift of God."
     },
     {
       "id": "lesson-09",
       "order": 9,
       "title": "God's Family",
-      "subtitle": "Chapter 10: Of Adoption",
-      "chapter": 10,
+      "subtitle": "Chapter 12: Of Adoption",
+      "chapter": 12,
       "chapterTitle": "Of Adoption",
       "estimatedMinutes": 10,
-      "citationCheck": "Verify section numbering for the adoption quote against your copy before printing.",
+      "citationCheck": "Quote is WCF 12.1 (the whole chapter), checked against the OPC text.",
       "confessionQuote": {
-        "text": "Those whom God effectually calleth, he also freely justifieth: not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; the righteousness of God in Christ imputed, and received by faith alone.",
-        "cite": "Westminster Confession of Faith 10.1",
-        "citeShort": "WCF 10.1",
-        "warning": "The opening clause of 10.1 echoes 9.1 in the standard printed text. Confirm the section number and the full wording in your copy before reading it aloud. If in doubt, cite the chapter title only: 'Chapter 10, Of Adoption.'"
-      },
-      "secondaryQuote": {
-        "text": "The adoption of the elect is the act of God, whereby he puts them into the relation and condition of children, and so makes them heirs.",
-        "cite": "Westminster Confession of Faith, Chapter 10, Of Adoption",
-        "citeShort": "WCF 10.1"
+        "text": "All those that are justified, God vouchsafeth, in and for his only Son Jesus Christ, to make partakers of the grace of adoption, by which they are taken into the number, and enjoy the liberties and privileges of the children of God, have his name put upon them, receive the Spirit of adoption, have access to the throne of grace with boldness, are enabled to cry, Abba, Father, are pitied, protected, provided for, and chastened by him, as by a father: yet never cast off, but sealed to the day of redemption; and inherit the promises, as heirs of everlasting salvation.",
+        "cite": "Westminster Confession of Faith 12.1",
+        "citeShort": "WCF 12.1"
       },
       "openingQuestion": "What is the difference between a servant and a son?",
       "openingAnswer": "A servant belongs to the house but is not family. A son is heir to everything his father has.",
       "unpack": [
         {
           "term": "adoption",
-          "meaning": "God takes a stranger and makes him His own child. This is a real legal act, not a feeling."
+          "meaning": "God takes a stranger and makes him His own child. It is a real act of God, not just a feeling."
         },
         {
-          "term": "relation and condition",
-          "meaning": "Two things happen: a new relationship with God, and a new condition of life."
+          "term": "taken into the number",
+          "meaning": "Counted as one of God's children. Your name is on the family list."
         },
         {
-          "term": "heirs",
-          "meaning": "Children inherit from their father. God is our Father, and we inherit His promises."
+          "term": "have his name put upon them",
+          "meaning": "Like a son carries his father's last name, God's children carry His name."
         },
         {
-          "term": "effectually calleth",
-          "meaning": "God's call is effective. Those He calls He also adopts."
+          "term": "Abba, Father",
+          "meaning": "We may speak to God the way a child speaks to his dad."
         },
         {
-          "term": "privileges of sons",
-          "meaning": "We can call God Father. We have an inheritance. We are heirs of God and joint heirs with Christ."
+          "term": "chastened by him, as by a father",
+          "meaning": "God corrects His children because He loves them, the way a good father does."
+        },
+        {
+          "term": "never cast off",
+          "meaning": "God never throws His children out of the family."
+        },
+        {
+          "term": "heirs of everlasting salvation",
+          "meaning": "Children inherit from their father. God's children inherit His promises forever."
         }
       ],
       "scripture": [
         {
           "ref": "Romans 8:14-17",
-          "text": "For as many as are led by the Spirit of God, these are sons of God. For ye have not received the spirit of bondage again unto fear, but ye have received the Spirit of adoption, whereby we cry, Abba, Father. And if children, then heirs; heirs of God, joint heirs with Christ, if so be that we suffer with him, that we may also be glorified together."
+          "text": "For as many as are led by the Spirit of God, they are the sons of God. For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father. The Spirit itself beareth witness with our spirit, that we are the children of God: And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together."
         },
         {
-          "ref": "Galatians 4:5",
-          "text": "But we are not bondmen, but sons; and, if a son, then an heir of God through Christ."
+          "ref": "Galatians 4:7",
+          "text": "Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ."
         },
         {
           "ref": "1 John 3:1",
-          "text": "See, what manner of love the Father hath bestowed upon us, that we should be called the sons of God!"
+          "text": "Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not."
         }
       ],
       "scriptureQuestions": [
         {
-          "ask": "What do we cry out when the Spirit of adoption comes?",
+          "ask": "What do we cry when we receive the Spirit of adoption?",
           "answer": "Abba, Father."
         },
         {
-          "ask": "Are we slaves or sons?",
+          "ask": "Are we servants or sons?",
           "answer": "Sons, and heirs of God through Christ."
         },
         {
@@ -776,21 +789,21 @@
         "point": "Adoption is God's word, not ours. It rests on His promise."
       },
       "memoryLine": {
-        "full": "God puts His people into the relation and condition of children, and makes them heirs.",
+        "full": "All those that are justified, God makes partakers of the grace of adoption, and they inherit the promises as heirs.",
         "short": "Not servants. Children. Heirs."
       },
       "questions": [
         {
           "ask": "Who does the adopting?",
-          "answer": "God."
+          "answer": "God, in and for His only Son Jesus Christ."
         },
         {
-          "ask": "What is the result?",
-          "answer": "A relation and condition of children, and heirs."
+          "ask": "What do God's adopted children receive?",
+          "answer": "His name, the Spirit of adoption, boldness to come to Him, His care and correction, and the promises as heirs."
         },
         {
-          "ask": "What can we call God because of this?",
-          "answer": "Father."
+          "ask": "Will God ever cast off one of His children?",
+          "answer": "No. They are never cast off, but sealed to the day of redemption."
         }
       ],
       "application": {
@@ -802,81 +815,81 @@
         "body": "You did not leave us as strangers. In Jesus You made us Your own. We are no longer slaves to sin or afraid of judgment. We are sons who can call You Father. Thank You for the inheritance You have given us in Christ. Teach us to live like sons and not like hired servants. Give us the courage to approach You freely, and the humility to love You more as we grow older.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "Adoption is the act of God whereby He puts His elect into the relation and condition of children, making them heirs, and giving them the privileges of sons, though all proper titles of sonship and inheritance belong only to Jesus Christ."
+      "olderBoyReview": "All who are justified are, for Christ's sake, made partakers of the grace of adoption: taken into the number of God's children, given His name and the Spirit of adoption, with access to Him, and are pitied, protected, provided for, and chastened as by a father, never cast off, and inheriting the promises as heirs of everlasting salvation."
     },
     {
       "id": "lesson-10",
       "order": 10,
       "title": "Set Apart for God",
-      "subtitle": "Chapter 11: Of Sanctification",
-      "chapter": 11,
+      "subtitle": "Chapter 13: Of Sanctification",
+      "chapter": 13,
       "chapterTitle": "Of Sanctification",
       "estimatedMinutes": 10,
-      "citationCheck": "Verify the section numbering for the sanctification quote against your copy before printing.",
+      "citationCheck": "Quotes are WCF 13.1 and 13.3, checked against the OPC text.",
       "confessionQuote": {
-        "text": "And those whom God hath called and regenerated, are further sanctified, and are kept in the same state of salvation; and the saints are made to increase in the knowledge of God, and in the knowledge of all the graces of the Spirit of God, and in the knowledge of the truth.",
-        "cite": "Westminster Confession of Faith, Chapter 11, Of Sanctification",
-        "citeShort": "WCF 11.1"
+        "text": "They, who are once effectually called, and regenerated, having a new heart, and a new spirit created in them, are further sanctified, really and personally, through the virtue of Christ's death and resurrection, by his Word and Spirit dwelling in them: the dominion of the whole body of sin is destroyed, and the several lusts thereof are more and more weakened and mortified; and they more and more quickened and strengthened in all saving graces, to the practice of true holiness, without which no man shall see the Lord.",
+        "cite": "Westminster Confession of Faith 13.1",
+        "citeShort": "WCF 13.1"
       },
       "secondaryQuote": {
-        "text": "Those that are effectually regenerated and called by the grace of God, are effectually regenerated and freed from death, and are born again of a new spiritual life in Christ; and are made the sons of God, and are adopted into the family of God, and are made heirs of the kingdom of God, and are sanctified, and are made free from the dominion of sin.",
-        "cite": "Westminster Confession of Faith, Chapter 11, Of Sanctification",
-        "citeShort": "WCF 11.3"
+        "text": "In which war, although the remaining corruption, for a time, may much prevail; yet, through the continual supply of strength from the sanctifying Spirit of Christ, the regenerate part doth overcome; and so, the saints grow in grace, perfecting holiness in the fear of God.",
+        "cite": "Westminster Confession of Faith 13.3",
+        "citeShort": "WCF 13.3"
       },
       "openingQuestion": "What is the difference between washing a dish and washing a person?",
       "openingAnswer": "A dish gets clean on the outside. A person gets clean all the way through.",
       "unpack": [
         {
           "term": "sanctification",
-          "meaning": "Making holy. God sets us apart for Himself and makes us like Jesus in our lives."
+          "meaning": "Being made holy. God sets us apart for Himself and makes us more like Jesus."
         },
         {
-          "term": "those whom God hath called and regenerated",
-          "meaning": "Sanctification follows salvation. It is not the way in. It is the result."
+          "term": "effectually called, and regenerated",
+          "meaning": "Sanctification comes after God has saved us. It is not the way in. It is what follows."
         },
         {
-          "term": "further sanctified",
-          "meaning": "It continues. It is a daily work, not a single moment."
+          "term": "further sanctified, really and personally",
+          "meaning": "God really changes us, day by day. It is a continuing work, not a single moment."
         },
         {
-          "term": "kept in the same state of salvation",
-          "meaning": "Those truly saved stay saved. God keeps them."
+          "term": "by his Word and Spirit dwelling in them",
+          "meaning": "God changes us through the Bible and by the Holy Spirit living in us."
         },
         {
-          "term": "increase in the knowledge",
-          "meaning": "Sanctification grows. It is not complete on the day you are saved."
-        },
-        {
-          "term": "freedom from the dominion of sin",
+          "term": "the dominion of the whole body of sin is destroyed",
           "meaning": "Sin still fights, but it no longer rules."
+        },
+        {
+          "term": "the regenerate part doth overcome",
+          "meaning": "There is a real battle inside us, but God's side wins in the end."
         }
       ],
       "scripture": [
         {
           "ref": "Philippians 2:13",
-          "text": "For it is God which worketh in you, both to will and to work of his good pleasure."
+          "text": "For it is God which worketh in you both to will and to do of his good pleasure."
         },
         {
           "ref": "1 Corinthians 6:19-20",
-          "text": "Know ye not that your body is the temple of the Holy Ghost which is in you, whom ye have of God; and that your body is the member of Christ? Therefore glorify God in your body, and in your spirit, which are God's."
+          "text": "What? know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own? For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God's."
         },
         {
           "ref": "James 2:17",
-          "text": "Faith without works is dead."
+          "text": "Even so faith, if it hath not works, is dead, being alone."
         }
       ],
       "scriptureQuestions": [
         {
-          "ask": "Who works in us both to will and to work?",
+          "ask": "Who works in us both to will and to do?",
           "answer": "God."
         },
         {
           "ask": "Whose temple is our body?",
-          "answer": "The Holy Ghost's."
+          "answer": "The Holy Ghost's. We are not our own; we are bought with a price."
         },
         {
-          "ask": "Is faith without works alive?",
-          "answer": "No, it is dead."
+          "ask": "What is faith without works?",
+          "answer": "Dead, being alone."
         }
       ],
       "objectLesson": {
@@ -891,21 +904,21 @@
         "point": "Sanctification is God's work in us, and it takes time."
       },
       "memoryLine": {
-        "full": "Those whom God has called and regenerated, He further sanctifies, and keeps in the same state of salvation.",
+        "full": "Those who are effectually called and regenerated are further sanctified, by His Word and Spirit dwelling in them.",
         "short": "Saved by grace. Sanctified by grace. Kept by grace."
       },
       "questions": [
         {
           "ask": "Does sanctification come before salvation or after?",
-          "answer": "After. God calls and regenerates, then further sanctifies."
+          "answer": "After. Those who are effectually called and regenerated are further sanctified."
         },
         {
           "ask": "Who does the work of sanctification?",
-          "answer": "God, by His Spirit."
+          "answer": "God, by His Word and Spirit dwelling in us."
         },
         {
           "ask": "Does sin still bother the believer?",
-          "answer": "Yes, but it no longer has dominion."
+          "answer": "Yes, but its dominion is destroyed, and the regenerate part overcomes."
         }
       ],
       "application": {
@@ -917,15 +930,15 @@
         "body": "You saved us and You keep us, and now we ask You to change us. Work in us that which we cannot do ourselves. Make us patient, honest, forgiving, and bold for You. Search our hearts for the things we call normal and show us they are sin. Where we have grown dull, begin again. Where You have begun, continue. May our home and our lives display the holiness of Jesus Christ.",
         "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
       },
-      "olderBoyReview": "Those whom God has called and regenerated are further sanctified and kept in the same state of salvation. Sanctification is the Spirit's work, applying the death and resurrection of Christ to the whole person, so that as the body is freed from the dominion of sin, so the spirit is quickened and conformed to Christ."
+      "olderBoyReview": "Those effectually called and regenerated are further sanctified, really and personally, through the virtue of Christ's death and resurrection, by His Word and Spirit dwelling in them. The dominion of sin is destroyed and its lusts weakened. The work is imperfect in this life, a continual war, but the regenerate part overcomes and the saints grow in grace."
     }
   ],
   "upcoming": [
     {
       "lesson": 11,
-      "chapter": 12,
+      "chapter": 16,
       "title": "Good Works That Follow",
-      "note": "Of Good Works. Chapter 12 follows directly on sanctification."
+      "note": "Chapter 16, Of Good Works."
     }
   ]
 }
