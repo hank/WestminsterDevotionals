@@ -1,0 +1,10 @@
+services:
+  westminster:
+    build: .
+    image: westminster-devotionals:latest
+    container_name: westminster-devotionals
+    restart: unless-stopped
+    ports:
+      # Put your reverse proxy (Caddy, Traefik, nginx) in front of this
+      # and point westminster.mowden.top at it.
+      - "127.0.0.1:8080:80"
