@@ -207,6 +207,10 @@ blockquote cite {
   letter-spacing: .04em;
   color: var(--muted);
 }
+blockquote cite a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+blockquote cite a:hover { color: var(--accent); }
+blockquote cite a::after { content: " \2197"; }
+@media print { blockquote cite a::after { content: ""; } }
 blockquote.confession p { font-size: 1.2rem; line-height: 1.55; }
 blockquote.confession.secondary { border-left-color: var(--gold); }
 blockquote.confession.secondary p { font-size: 1rem; }

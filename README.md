@@ -12,6 +12,8 @@ GitHub Pages. A Docker/nginx setup is included as an alternative.
 - Each lesson laid out in the ten-step order: opening prayer, opening
   question, Confession text, word study, Scripture, object lesson, memory
   line, three questions, family application, closing prayer.
+- Every Confession citation links to its chapter in the OPC text, and every
+  Bible reference links to the KJV passage on BibleGateway.
 - Answers are tucked behind "Answer" toggles so you can quiz the boys.
 - 10-minute timer.
 - "We taught this lesson" checkbox (saved in the browser's local storage, so

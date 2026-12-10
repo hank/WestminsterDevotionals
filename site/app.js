@@ -21,6 +21,17 @@
   const fmtDate = (iso) => new Date(iso).toLocaleDateString(undefined,
     { year: 'numeric', month: 'short', day: 'numeric' });
 
+  // Source links, built from the citations so new lessons get them for free.
+  const WCF_URL = 'https://www.opc.org/wcf.html';
+  const wcfUrl = (q) => {
+    const m = String(q.citeShort || q.cite || '').match(/(\d+)(?:\.\d+)?\s*$/);
+    return q.url || (m ? `${WCF_URL}#Chapter_${m[1].padStart(2, '0')}` : WCF_URL);
+  };
+  const kjvUrl = (ref) =>
+    `https://www.biblegateway.com/passage/?search=${encodeURIComponent(ref)}&version=KJV`;
+  const extLink = (href, text) =>
+    `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+
   const debugNote = (text) => (DEBUG && text)
     ? `<p class="debug-note"><strong>Citation check:</strong> ${esc(text)}</p>` : '';
 
@@ -100,7 +111,7 @@
     const quote = (q, cls) => q ? `
       <blockquote class="${cls}">
         <p>${esc(q.text)}</p>
-        <cite>${esc(q.cite)}</cite>
+        <cite>${extLink(wcfUrl(q), q.cite)}</cite>
         ${DEBUG && q.warning ? `<p class="debug-note"><strong>Warning:</strong> ${esc(q.warning)}</p>` : ''}
       </blockquote>` : '';
 
@@ -149,7 +160,7 @@
           ${l.scripture.map((s) => `
             <blockquote class="scripture">
               <p>${esc(s.text)}</p>
-              <cite>${esc(s.ref)} (KJV)</cite>
+              <cite>${extLink(kjvUrl(s.ref), s.ref)} (KJV)</cite>
             </blockquote>`).join('')}
           ${qaList(l.scriptureQuestions)}
         </section>
