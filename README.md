@@ -3,8 +3,8 @@
 Ten-minute family devotional lessons through the Westminster Confession of
 Faith. Served at **westminster.mowden.top**.
 
-A static single-page site (plain HTML/CSS/JS, no build step) served by nginx
-in Docker.
+A static single-page site (plain HTML/CSS/JS, no build step), hosted on
+GitHub Pages. A Docker/nginx setup is included as an alternative.
 
 ## Features
 
@@ -20,14 +20,28 @@ in Docker.
 - Print button: produces a clean handout with the answers shown.
 - Light and dark mode.
 
-## Run it
+## Hosting on GitHub Pages (primary)
+
+Every push to `main` deploys `site/` via `.github/workflows/pages.yml`.
+
+One-time setup:
+
+1. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+   (Pages on a *private* repo needs a paid GitHub plan; on the free plan the
+   repo must be public.)
+2. DNS: add a `CNAME` record `westminster` → `hank.github.io` on mowden.top.
+3. Back in Settings → Pages, confirm the custom domain
+   `westminster.mowden.top` (also set by `site/CNAME`) and tick
+   **Enforce HTTPS** once the certificate is issued.
+
+## Running with Docker (alternative)
 
 ```sh
 docker compose up -d --build
 ```
 
-The container listens on `127.0.0.1:8080`. Point your reverse proxy at it,
-for example with Caddy:
+The container listens on `127.0.0.1:8080`; put a reverse proxy in front of
+it, e.g. Caddy:
 
 ```
 westminster.mowden.top {
