@@ -18,26 +18,284 @@
       "family application",
       "closing prayer"
     ],
-    "completed": [
-      {
-        "lesson": 1,
-        "chapters": [
-          1,
-          2
-        ],
-        "title": "The Triune God"
-      },
-      {
-        "lesson": 2,
-        "chapters": [
-          3
-        ],
-        "title": "God the Creator"
-      }
-    ],
     "sourceNote": "Scripture quotations are from the King James Version. Confession quotations are from the Westminster Confession of Faith."
   },
   "lessons": [
+    {
+      "id": "lesson-01",
+      "order": 1,
+      "title": "The Triune God",
+      "subtitle": "Chapter 2: Of God, and of the Holy Trinity",
+      "chapterTitle": "Of God, and of the Holy Trinity",
+      "estimatedMinutes": 10,
+      "citationCheck": "Quotes are WCF 2.3 (split in two) and 2.1 (shortened, omission marked), checked against the OPC text. Chapter 1 (Of the Holy Scripture) is not covered by this lesson.",
+      "confessionQuote": {
+        "text": "In the unity of the Godhead there be three persons, of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost.",
+        "cite": "Westminster Confession of Faith 2.3",
+        "citeShort": "WCF 2.3"
+      },
+      "secondaryQuote": {
+        "text": "The Father is of none, neither begotten, nor proceeding; the Son is eternally begotten of the Father; the Holy Ghost eternally proceeding from the Father and the Son.",
+        "cite": "Westminster Confession of Faith 2.3",
+        "citeShort": "WCF 2.3"
+      },
+      "tertiaryQuote": {
+        "text": "There is but one only, living, and true God, who is infinite in being and perfection, a most pure spirit, invisible, without body, parts, or passions; immutable, immense, eternal, incomprehensible, almighty, most wise, most holy, most free, most absolute; … most loving, gracious, merciful, long-suffering, abundant in goodness and truth …",
+        "cite": "Westminster Confession of Faith 2.1",
+        "citeShort": "WCF 2.1"
+      },
+      "openingQuestion": "How many gods are there?",
+      "openingAnswer": "Only one. And He has three Persons: Father, Son, and Holy Spirit.",
+      "responsiveReading": [
+        {
+          "leader": "Hear, O Israel: The LORD our God is one LORD.",
+          "cite": "Deuteronomy 6:4"
+        },
+        {
+          "leader": "And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.",
+          "cite": "Deuteronomy 6:5"
+        },
+        {
+          "leader": "And thou shalt teach them diligently unto thy children, and shalt talk of them when thou sittest in thine house, and when thou walkest by the way, and when thou liest down, and when thou risest up.",
+          "cite": "Deuteronomy 6:7"
+        }
+      ],
+      "unpack": [
+        {
+          "term": "one substance",
+          "meaning": "They are not three separate gods. They share one divine nature. Each is fully God."
+        },
+        {
+          "term": "three persons",
+          "meaning": "The Father is not the Son. The Son is not the Holy Ghost. The Holy Ghost is not the Father. Real persons, really distinct."
+        },
+        {
+          "term": "of one substance, power, and eternity",
+          "meaning": "None of the three is greater, weaker, or younger than the others. They are equal."
+        },
+        {
+          "term": "eternally begotten of the Father",
+          "meaning": "The Son has always existed as God the Son. He was not made and He did not begin."
+        },
+        {
+          "term": "eternally proceeding from the Father and the Son",
+          "meaning": "The Holy Ghost has always existed, coming from the Father and the Son. He is not a creature."
+        },
+        {
+          "term": "one only, living, and true God",
+          "meaning": "There is no other. He is real and He gives life."
+        },
+        {
+          "term": "without body, parts, or passions",
+          "meaning": "God is pure spirit. He has no body, no pieces, and is never pushed around by moods."
+        },
+        {
+          "term": "immutable, immense, eternal",
+          "meaning": "He cannot change, He cannot be measured or contained, and He has no beginning and no end."
+        }
+      ],
+      "scripture": [
+        {
+          "ref": "Deuteronomy 6:4",
+          "text": "Hear, O Israel: The LORD our God is one LORD."
+        },
+        {
+          "ref": "Matthew 28:19",
+          "text": "Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost."
+        },
+        {
+          "ref": "2 Corinthians 13:14",
+          "text": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen."
+        },
+        {
+          "ref": "John 1:1-3",
+          "text": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him; and without him was not any thing made that was made."
+        }
+      ],
+      "scriptureQuestions": [
+        {
+          "ask": "What does 'the LORD our God is one LORD' mean?",
+          "answer": "There is only one God."
+        },
+        {
+          "ask": "In whose name are disciples baptized?",
+          "answer": "In the name of the Father, and of the Son, and of the Holy Ghost."
+        },
+        {
+          "ask": "Who made all things?",
+          "answer": "The Word, who is God. Without Him was not any thing made that was made."
+        },
+        {
+          "ask": "What three gifts does 2 Corinthians 13:14 name?",
+          "answer": "The grace of the Lord Jesus Christ, the love of God, and the communion of the Holy Ghost."
+        }
+      ],
+      "objectLesson": {
+        "title": "The Flashlight",
+        "instructions": [
+          "Hold a flashlight and shine it on the wall. Say: 'This light is not a second light. There is one bulb. The light and the glow are not two different things, yet they are not the same thing either.'",
+          "Say: 'God is like that, only much more so. The Father, Son, and Holy Ghost are one God. Not three gods. Not one Person called by three names. They are one Being in three Persons.'",
+          "Say: 'But every picture of God falls short. The Confession says the three Persons are of one substance, power, and eternity. The Son is not less God than the Father. The Holy Ghost is not less God than the Son.'"
+        ],
+        "point": "Three Persons, one God, equal in power and glory."
+      },
+      "memoryLine": {
+        "full": "In the unity of the Godhead there be three persons, of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost.",
+        "short": "One God. Three Persons. Equal in glory."
+      },
+      "questions": [
+        {
+          "ask": "How many Gods are there?",
+          "answer": "Only one."
+        },
+        {
+          "ask": "Name the three Persons.",
+          "answer": "God the Father, God the Son, and God the Holy Ghost."
+        },
+        {
+          "ask": "Are they three separate gods?",
+          "answer": "No. Three persons in one God, of one substance, power, and eternity."
+        }
+      ],
+      "application": {
+        "assignment": "Every day this week, before bed, the family says the memory line together. Then each boy names one thing he saw that day which shows God's power, and one thing which shows God's goodness.",
+        "discussion": "If the three Persons of God are equal in glory, how should we talk about God in our prayers?"
+      },
+      "prayer": {
+        "opening": "Father, Son, and Holy Spirit, we thank You. There is one God, and we worship Him.",
+        "body": "We thank You that You are infinite and eternal, almighty and wise, holy and good. We thank You that You are one God in three Persons, and that we may come to You as children come to a Father, through Jesus our Lord, in the Holy Spirit. We bless You for who You are. Teach us to love You with all our heart, and with all our soul, and with all our might.",
+        "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
+      },
+      "olderBoyReview": "There is but one only, living, and true God, infinite in being and perfection, a most pure spirit, without body, parts, or passions; immutable, immense, eternal, almighty, most wise, most holy, most free, most absolute. In the unity of the Godhead there are three persons, of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost.",
+      "chapter": 2
+    },
+    {
+      "id": "lesson-02",
+      "order": 2,
+      "title": "God the Creator",
+      "subtitle": "Chapter 4: Of Creation",
+      "chapterTitle": "Of Creation",
+      "estimatedMinutes": 10,
+      "citationCheck": "Quotes are WCF 4.1 and the last sentence of 2.2, checked against the OPC text. Chapter 3 (Of God's Eternal Decree) is not covered by this lesson.",
+      "confessionQuote": {
+        "text": "It pleased God the Father, Son, and Holy Ghost, for the manifestation of the glory of his eternal power, wisdom, and goodness, in the beginning, to create, or make of nothing, the world, and all things therein whether visible or invisible, in the space of six days; and all very good.",
+        "cite": "Westminster Confession of Faith 4.1",
+        "citeShort": "WCF 4.1"
+      },
+      "secondaryQuote": {
+        "text": "To him is due from angels and men, and every other creature, whatsoever worship, service, or obedience he is pleased to require of them.",
+        "cite": "Westminster Confession of Faith 2.2",
+        "citeShort": "WCF 2.2"
+      },
+      "openingQuestion": "Who made the sun, the trees, the dogs, and you?",
+      "openingAnswer": "God. The Father, Son, and Holy Ghost made everything.",
+      "unpack": [
+        {
+          "term": "God the Father, Son, and Holy Ghost",
+          "meaning": "All three Persons of the one God made the world together."
+        },
+        {
+          "term": "make of nothing",
+          "meaning": "God did not use anything that was already there. Before He spoke, there was nothing at all."
+        },
+        {
+          "term": "it pleased God",
+          "meaning": "God made what He wanted to make. Nothing outside of God made Him do it."
+        },
+        {
+          "term": "for the manifestation of the glory of his eternal power, wisdom, and goodness",
+          "meaning": "Creation is a giant sign that shows how strong, how wise, and how good God is."
+        },
+        {
+          "term": "whether visible or invisible",
+          "meaning": "God made the things we can see, like trees and stars, and the things we cannot, like angels."
+        },
+        {
+          "term": "in the space of six days; and all very good",
+          "meaning": "God made everything in six days, and when He finished, all of it was very good."
+        },
+        {
+          "term": "whatsoever worship, service, or obedience",
+          "meaning": "Everything God made owes Him worship and obedience. No creature is God's equal."
+        }
+      ],
+      "scripture": [
+        {
+          "ref": "Genesis 1:1",
+          "text": "In the beginning God created the heaven and the earth."
+        },
+        {
+          "ref": "Psalm 19:1",
+          "text": "The heavens declare the glory of God; and the firmament sheweth his handywork."
+        },
+        {
+          "ref": "Colossians 1:16",
+          "text": "For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him."
+        },
+        {
+          "ref": "Revelation 4:11",
+          "text": "Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created."
+        }
+      ],
+      "scriptureQuestions": [
+        {
+          "ask": "Who made the heaven and the earth?",
+          "answer": "God."
+        },
+        {
+          "ask": "What do the heavens declare?",
+          "answer": "The glory of God. The firmament shows His handywork."
+        },
+        {
+          "ask": "Were all things created by the Son?",
+          "answer": "Yes. All things were created by Him, and for Him, visible and invisible."
+        },
+        {
+          "ask": "Why is the Lord worthy of glory?",
+          "answer": "Because He created all things, and for His pleasure they are and were created."
+        }
+      ],
+      "objectLesson": {
+        "title": "The Block and the Maker",
+        "instructions": [
+          "Take a small wooden block. Turn it slowly in the light. Ask: 'If I made this block, what would it show you about me?'",
+          "Let the boys answer: that you made it, that you have skill, that you like making things, that the design shows your mind.",
+          "Say: 'The sky is God's enormous block. The sun, the moon, the trees, the snow, your fingerprints, the inside of your eye, and the ground under your feet all announce His glory. Psalm 19 says, \"The heavens declare the glory of God.\"'",
+          "Ask: 'If creation declares God's glory, what should our lives do with that glory?'",
+          "Suggested answer: 'We should worship Him and tell other people about Him.'"
+        ],
+        "point": "Creation is God's announcement of His glory, and we are responsible to worship Him for it."
+      },
+      "memoryLine": {
+        "full": "God the Father, Son, and Holy Ghost made all things of nothing, in six days, and all very good, to show the glory of His power, wisdom, and goodness.",
+        "short": "One God made everything, and it was very good."
+      },
+      "questions": [
+        {
+          "ask": "Who made all things?",
+          "answer": "One God in three Persons: the Father, Son, and Holy Ghost."
+        },
+        {
+          "ask": "Why did God make everything?",
+          "answer": "To show the glory of His eternal power, wisdom, and goodness."
+        },
+        {
+          "ask": "Is any creature equal to God?",
+          "answer": "No. Every creature, angels and men too, owes Him worship and obedience."
+        }
+      ],
+      "application": {
+        "assignment": "Each boy gets one assignment for the week. One thing to observe: tell the family what you noticed and what it says about God. One thing to do: take care of something God gave you, such as a pet, a tool, a room, or a piece of land. One thing to say: tell someone else that creation shows God's glory.",
+        "discussion": "What in our yard or our neighborhood shows God's glory but usually gets ignored?"
+      },
+      "prayer": {
+        "opening": "Father, Son, and Holy Spirit, we thank You. You made everything, and You made it good.",
+        "body": "Forgive us for what we have made wrongly, and teach us to care for what You have made well. Open our eyes to see Your glory in the sky, in the fields, in the animals, and in the people You love. Help us to worship You, and help us to tell others that You made all things and that You are good.",
+        "closing": "All glory to You, Father, Son, and Holy Spirit, one God, forever and ever. Amen."
+      },
+      "olderBoyReview": "It pleased God the Father, Son, and Holy Ghost, for the manifestation of the glory of His eternal power, wisdom, and goodness, in the beginning to create, or make of nothing, the world and all things in it, visible and invisible, in the space of six days, and all very good. To Him is due from every creature whatever worship, service, or obedience He requires.",
+      "chapter": 4
+    },
     {
       "id": "lesson-03",
       "order": 3,

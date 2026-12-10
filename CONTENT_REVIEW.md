@@ -1,4 +1,4 @@
-# Content review: lessons 3–10
+# Content review: lessons 1–10
 
 ## Fixed (December 2026)
 
@@ -13,6 +13,8 @@
 
   | Lesson | Topic | Now cites |
   |---:|---|---|
+  | 1 | The Triune God | Ch. 2, Of God, and of the Holy Trinity (2.3, 2.1) |
+  | 2 | God the Creator | Ch. 4, Of Creation (4.1, 2.2) |
   | 3 | God the Provider | Ch. 5, Of Providence (5.1, 5.3) |
   | 4 | The Covenant of Grace | Ch. 7, Of God's Covenant with Man (7.3, 7.1) |
   | 5 | God Became Human | Ch. 8, Of Christ the Mediator (8.2) |
@@ -28,6 +30,15 @@
   Philippians 2:5-7 is now 2:5-8. Romans 8:28, which was off-topic in the
   Mediator lesson, was replaced with 2 Corinthians 5:18. Questions that
   quoted the old wording were updated.
+
+- **Lessons 1 and 2** (added later) had the same problems. Lesson 1's
+  "WCF 2.1" quote was actually the Shorter Catechism (Q6), its "2.2" was
+  really 2.3, and its "1.1" was really 2.1; chapter 1 is about Scripture.
+  Lesson 2's "3.3 / 3.6 / 3.7" quotes do not exist: chapter 3 is the Decree,
+  and creation is 4.1. Deuteronomy 6:4, Matthew 28:19, 2 Corinthians 13:14,
+  John 1:1-3, Colossians 1:16 and Revelation 4:11 were not KJV wording. The
+  source file also had invalid JSON (unescaped quotes in lesson 2's object
+  lesson).
 
 Lesson titles, opening questions, object lessons, applications and prayers
 are unchanged, except for one line in lesson 7's object lesson that quoted
@@ -49,7 +60,7 @@ The 1646 chapter order is:
 | 8 | Of Christ the Mediator | 17 | Of the Perseverance of the Saints |
 | 9 | Of Free Will | | |
 
-The current lessons skip **Ch. 4 Creation**, **Ch. 6 the Fall** and
-**Ch. 9 Free Will**. Lesson 2 ("God the Creator") is listed as chapter 3, but
-chapter 3 is God's Eternal Decree, and creation is chapter 4. Lessons 14
-(Saving Faith) and 15 (Repentance) also come before Good Works.
+The current lessons skip **Ch. 1 Holy Scripture**, **Ch. 3 God's Eternal
+Decree**, **Ch. 6 the Fall** and **Ch. 9 Free Will**. Chapters 14 (Saving
+Faith), 15 (Repentance) and 17 (Perseverance) also remain before and after
+Good Works (ch. 16).

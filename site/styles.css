@@ -296,3 +296,11 @@ details .a { margin: .25rem 0 0; color: var(--ok); }
   details > * { display: block; }
   details .a::before { content: "Answer: "; font-weight: 600; }
 }
+
+/* responsive reading */
+.responsive { background: var(--accent-soft); border-radius: 8px; padding: .9rem 1.2rem; margin-bottom: 1rem; }
+.responsive p { margin: 0 0 .5rem; }
+.responsive p:last-child { margin-bottom: 0; }
+.responsive-label { font-family: var(--sans); font-size: .8rem; color: var(--muted); }
+.responsive cite { font-family: var(--sans); font-style: normal; font-size: .75rem; color: var(--muted); white-space: nowrap; }
+.responsive cite a { color: inherit; }

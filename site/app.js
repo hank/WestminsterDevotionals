@@ -146,6 +146,7 @@
           <h2><span class="step-n">3</span> The Confession</h2>
           ${quote(l.confessionQuote, 'confession')}
           ${quote(l.secondaryQuote, 'confession secondary')}
+          ${quote(l.tertiaryQuote, 'confession secondary')}
         </section>
 
         <section class="step">
@@ -157,6 +158,12 @@
 
         <section class="step">
           <h2><span class="step-n">5</span> Read the Word</h2>
+          ${l.responsiveReading ? `
+            <div class="responsive">
+              <p class="responsive-label">Read together: parent reads a line, boys repeat it.</p>
+              ${l.responsiveReading.map((r) => `
+                <p>${esc(r.leader)} <cite>${extLink(kjvUrl(r.cite), r.cite)}</cite></p>`).join('')}
+            </div>` : ''}
           ${l.scripture.map((s) => `
             <blockquote class="scripture">
               <p>${esc(s.text)}</p>
